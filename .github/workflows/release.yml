@@ -114,7 +114,7 @@ jobs:
       matrix: ${{ fromJSON(needs.build.outputs.matrix) }}
     steps:
       - name: Download jars
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: release
 
@@ -142,7 +142,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Download jars
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: release
 
