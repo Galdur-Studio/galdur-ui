@@ -13,7 +13,7 @@ jobs:
     steps:
       - name: Lire les métadonnées de la mise à jour
         id: meta
-        uses: dependabot/fetch-metadata@v2
+        uses: dependabot/fetch-metadata@v3
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
 
